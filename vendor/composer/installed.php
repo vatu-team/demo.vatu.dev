@@ -3,7 +3,7 @@
         'name' => 'vatu/wordpress-demo',
         'pretty_version' => 'dev-trunk',
         'version' => 'dev-trunk',
-        'reference' => 'fbbd6cccf3fcbbda66851e3dc6b1c19fbe232e6e',
+        'reference' => 'e5e28e34629a9c1b006c670443976c1858b323d2',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -237,7 +237,7 @@
         'vatu/wordpress-demo' => array(
             'pretty_version' => 'dev-trunk',
             'version' => 'dev-trunk',
-            'reference' => 'fbbd6cccf3fcbbda66851e3dc6b1c19fbe232e6e',
+            'reference' => 'e5e28e34629a9c1b006c670443976c1858b323d2',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
